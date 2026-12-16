@@ -1,0 +1,13 @@
+services:
+    - type: web
+    name: ratestickersbot
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python main.py
+    envVars:
+            - key: BOT_TOKEN
+        sync: false
+            - key: ADMIN_ID
+        sync: false
+            - key: BOT_USERNAME
+        sync: false
